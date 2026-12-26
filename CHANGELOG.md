@@ -7,6 +7,13 @@ y el versionado las reglas de la [Constitución del proyecto](constitution/const
 `ApplicationDisplayVersion` (legible) y `ApplicationVersion` (entero incremental) se
 actualizan en sincronía antes de cada publicación.
 
+## [2026.10.24.0] — 2026-10-24
+
+`versionCode`: 2026102400
+
+### Cambiado
+- Versión nueva para la prueba cerrada de Google Play; sin cambios en la aplicación.
+
 ## [2026.10.02.0] — 2026-10-02
 
 `versionCode`: 2026100200 (sustituye a la 2026.09.30.0, que no llegó a subirse a Play)
